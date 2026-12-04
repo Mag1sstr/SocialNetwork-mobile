@@ -6,7 +6,7 @@ function AllChatsPage() {
   return (
     <>
       <header className="p-4 mb-1">
-        <h1 className="text-[22px] font-bold">Чаты</h1>
+        {/* <h1 className="text-[22px] font-bold">Чаты</h1> */}
       </header>
       <div className="px-4">
         <div className="flex gap-2.5 items-center">
