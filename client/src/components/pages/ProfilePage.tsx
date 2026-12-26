@@ -42,7 +42,7 @@ function ProfilePage() {
         </div>
         <div className="flex flex-col items-center">
           <p className="font-bold">48</p>
-          <p className="text-xs text-(--text)">публикаций</p>
+          <p className="text-xs text-(--text)">друзей</p>
         </div>
       </div>
 
