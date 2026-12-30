@@ -5,7 +5,6 @@ export const useDebounce = (v: string, delay = 1500) => {
 
   useEffect(() => {
     const timer = setTimeout(() => setDebValue(v), delay);
-
     return () => clearTimeout(timer);
   }, [v]);
 
