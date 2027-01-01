@@ -1,3 +1,6 @@
+interface IProps {
+  type?: "main" | "friends";
+}
 function Search() {
   return (
     <div className="bg-(--card-bg) border border-(--border) flex-1 py-2.75 px-3.5 rounded-[19px] flex gap-2.5 max-w-full mx-4">
