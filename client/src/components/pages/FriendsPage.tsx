@@ -1,11 +1,13 @@
 import { Link } from "react-router-dom";
+import Search from "../ui/Search";
 
 function FriendsPage() {
   return (
     <>
       <header className="p-4 font-bold text-[22px]">Друзья</header>
       <div className="flex gap-2.5 items-center mb-3">
-        <div className="bg-(--card-bg) border border-(--border) flex-1 py-2.75 px-3.5 rounded-[19px] flex gap-2.5 max-w-full mx-4">
+        <Search />
+        {/* <div className="bg-(--card-bg) border border-(--border) flex-1 py-2.75 px-3.5 rounded-[19px] flex gap-2.5 max-w-full mx-4">
           <img src="/icons/search.svg" alt="" />
 
           <input
@@ -13,7 +15,7 @@ function FriendsPage() {
             type="text"
             placeholder="Поиск друзей"
           />
-        </div>
+        </div> */}
       </div>
       <div className="px-4">
         <p className="text-(--text) mb-2.5">Возможно вам знакомы:</p>
