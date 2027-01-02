@@ -5,7 +5,7 @@ import AuthPage from "./components/pages/AuthPage";
 import { useGetMeQuery } from "./api/api";
 
 function App() {
-  const [screen, setScreen] = useState<"load" | "auth" | "app">("load");
+  const [screen, setScreen] = useState<"load" | "auth" | "app">("app");
   const { data, isSuccess } = useGetMeQuery();
 
   useEffect(() => {

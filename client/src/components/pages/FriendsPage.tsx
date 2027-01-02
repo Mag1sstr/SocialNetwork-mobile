@@ -6,7 +6,7 @@ function FriendsPage() {
     <>
       <header className="p-4 font-bold text-[22px]">Друзья</header>
       <div className="flex gap-2.5 items-center mb-3">
-        <Search />
+        <Search type="friends" />
         {/* <div className="bg-(--card-bg) border border-(--border) flex-1 py-2.75 px-3.5 rounded-[19px] flex gap-2.5 max-w-full mx-4">
           <img src="/icons/search.svg" alt="" />
 
